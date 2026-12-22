@@ -1,0 +1,12 @@
+C:\Users\SAKSHI's\Desktop\mystery solver\Main.java
+C:\Users\SAKSHI's\Desktop\mystery solver\WebMain.java
+C:\Users\SAKSHI's\Desktop\mystery solver\database\DBConnection.java
+C:\Users\SAKSHI's\Desktop\mystery solver\model\Case.java
+C:\Users\SAKSHI's\Desktop\mystery solver\model\Detective.java
+C:\Users\SAKSHI's\Desktop\mystery solver\model\Person.java
+C:\Users\SAKSHI's\Desktop\mystery solver\model\Suspect.java
+C:\Users\SAKSHI's\Desktop\mystery solver\service\CaseInvestigation.java
+C:\Users\SAKSHI's\Desktop\mystery solver\service\CaseManager.java
+C:\Users\SAKSHI's\Desktop\mystery solver\service\Investigation.java
+C:\Users\SAKSHI's\Desktop\mystery solver\web\PageHandler.java
+C:\Users\SAKSHI's\Desktop\mystery solver\web\WebServer.java
